@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "366248625762",
+    "project_id": "travelpartnerfinder",
+    "storage_bucket": "travelpartnerfinder.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:366248625762:android:c5ca303811f84df4bd733b",
+        "android_client_info": {
+          "package_name": "com.example.travelpartnerfinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBODcPrAtgowtTDdbvI7xfRaGKolD95ft8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
